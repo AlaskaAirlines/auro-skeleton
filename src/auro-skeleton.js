@@ -19,9 +19,12 @@ import tokensCss from "./styles/tokens.scss";
  * - **Fills its container**: The skeleton always fills the width of its container unless you set a width, and it needs a height set with CSS.
  * - **Screen reader text**: The skeleton always includes the hidden text "Loading..." for screen reader users.
  *
- * @summary A loading placeholder with a shimmer animation and circle, oval, or rectangle shapes.
- * @example
+ * **Example:**
+ * ```html
  * <auro-skeleton shape="rectangle" style="width: 400px; height: 300px"></auro-skeleton>
+ * ```
+ *
+ * @summary A loading placeholder with a shimmer animation and circle, oval, or rectangle shapes.
  * @customElement auro-skeleton
  */
 export class AuroSkeleton extends LitElement {
@@ -42,6 +45,7 @@ export class AuroSkeleton extends LitElement {
       /**
        * Sets the skeleton's outline. `circle` makes an ellipse, which is a circle when the width and height match, `oval` gives it fully rounded ends, and `rectangle` gives it slightly rounded corners. When not set, the corners are square.
        * @type {'circle' | 'oval' | 'rectangle'}
+       * @category ui
        */
       shape: { 
         type: String,
